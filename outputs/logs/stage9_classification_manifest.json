@@ -1,0 +1,36 @@
+{
+  "experiment_name": "stage9_classification",
+  "run_id": "run_20261219_183340",
+  "timestamp_utc": "2026-12-20T01:03:52.108450+00:00",
+  "python_version": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_available": true,
+  "fbm_best_ord": [
+    "Gini index of edge weights",
+    [
+      0.8700000000000001,
+      0.023448389915287936
+    ]
+  ],
+  "fbm_best_glcm": [
+    "Homogeneity",
+    [
+      0.45235294117647057,
+      0.015440476174596091
+    ]
+  ],
+  "ising_best_ord": [
+    "Global node entropy",
+    [
+      0.9995,
+      0.0015000000000000013
+    ]
+  ],
+  "ising_best_glcm": [
+    "Homogeneity",
+    [
+      0.9914999999999999,
+      0.006344288770224766
+    ]
+  ]
+}

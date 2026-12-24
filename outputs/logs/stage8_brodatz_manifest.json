@@ -1,0 +1,51 @@
+{
+  "experiment_name": "stage8_brodatz",
+  "run_id": "run_20261219_183340",
+  "timestamp_utc": "2026-12-19T19:29:48.239350+00:00",
+  "python_version": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_available": true,
+  "count": 111,
+  "files": [
+    {
+      "name": "D1",
+      "shape": [
+        643,
+        643
+      ],
+      "sha256": "810a8fce67bd815a"
+    },
+    {
+      "name": "D2",
+      "shape": [
+        640,
+        640
+      ],
+      "sha256": "4342ff77a3730beb"
+    },
+    {
+      "name": "D3",
+      "shape": [
+        640,
+        640
+      ],
+      "sha256": "5f7e1e8509a035dc"
+    },
+    {
+      "name": "D4",
+      "shape": [
+        640,
+        640
+      ],
+      "sha256": "3a4e9e46067bc2b8"
+    },
+    {
+      "name": "D5",
+      "shape": [
+        640,
+        640
+      ],
+      "sha256": "de043200a321eb07"
+    }
+  ]
+}

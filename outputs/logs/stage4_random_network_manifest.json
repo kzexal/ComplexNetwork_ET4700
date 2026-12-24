@@ -1,0 +1,16 @@
+{
+  "experiment_name": "stage4_random_network",
+  "run_id": "run_20261219_183340",
+  "timestamp_utc": "2026-12-19T18:45:33.172264+00:00",
+  "python_version": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_available": true,
+  "exact_reference": {
+    "gini": 0.28386752136752136,
+    "H_gn": 3.924116690846774,
+    "avg_shortest_path": 0.0020128824476650566,
+    "strength_variance": 2.0061770254033708e-35,
+    "strength_kurtosis": NaN,
+    "weighted_transitivity": 0.32542254970336576
+  }
+}

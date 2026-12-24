@@ -1,0 +1,12 @@
+{
+  "experiment_name": "stage3_connectivity",
+  "run_id": "run_20261219_183340",
+  "timestamp_utc": "2026-12-19T18:38:40.960498+00:00",
+  "python_version": "3.13.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cuda_available": true,
+  "nodes_2x2": 24,
+  "edges_2x2": 416,
+  "nodes_3x2": 720,
+  "edges_3x2": 104184
+}

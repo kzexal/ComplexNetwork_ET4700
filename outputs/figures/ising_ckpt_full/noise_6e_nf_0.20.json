@@ -1,0 +1,18 @@
+{
+  "Gini index of edge weights": {
+    "mean": 0.9475,
+    "std": 0.01006230589874904
+  },
+  "GLCM Correlation": {
+    "mean": 0.5755,
+    "std": 0.037312866413611256
+  },
+  "PCA of edge weights (1st PC)": {
+    "mean": 0.9560000000000001,
+    "std": 0.010908712114635701
+  },
+  "All 5 GLCM features": {
+    "mean": 0.9574999999999999,
+    "std": 0.013275918047351742
+  }
+}
