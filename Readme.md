@@ -1,6 +1,6 @@
 # Mapping Images into Ordinal Networks — Replication Study (ET4700)
 
-Tái tạo (replication) và khảo sát thực nghiệm nghiên cứu **"Mapping images into ordinal networks"** của Arthur A. B. Pessa và Haroldo V. Ribeiro (*Physical Review E* **102**, 052312, 2020).
+Tái tạo và khảo sát thực nghiệm nghiên cứu **"Mapping images into ordinal networks"** của Arthur A. B. Pessa và Haroldo V. Ribeiro (*Physical Review E* **102**, 052312, 2020).
 
 ## Cấu trúc thư mục
 
