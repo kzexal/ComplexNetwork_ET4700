@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Office / OS temporary files
+~$*.docx
+~$*.pptx
+~$*.xlsx
+.DS_Store
+Thumbs.db
+
+# Experiment caches & checkpoints (giữ lại ảnh .png trong outputs/figures/)
+outputs/figures/ising_ckpt_full/
+outputs/figures/*.npz
