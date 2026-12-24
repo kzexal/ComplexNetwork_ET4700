@@ -21,7 +21,7 @@ Tái tạo và khảo sát thực nghiệm nghiên cứu **"Mapping images into 
     └── reports/                  # Báo cáo tổng hợp (nếu có)
 ```
 
-> **Lưu ý khi chạy code:** Trong thư mục `src/`, bạn có thể sử dụng trực tiếp file `ordinal_networks_full.py` hoặc mở file `ordinal_networks_full.ipynb` trên **Google Colab**. Toàn bộ hình ảnh sinh ra từ code sẽ được lưu trong thư mục `outputs/figures/`.
+> **Lưu ý khi chạy code:** Trong thư mục `src/`, cả hai file `ordinal_networks_full.py` và `ordinal_networks_full.ipynb` đều có thể chạy **cục bộ (local)**; ngoài ra, file `.ipynb` cũng tiện để mở trực tiếp trên **Google Colab**. Toàn bộ hình ảnh sinh ra từ code sẽ được lưu trong thư mục `outputs/figures/`.
 
 ## Nội dung triển khai trong `src/ordinal_networks_full.py`
 
