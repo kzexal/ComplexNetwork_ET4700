@@ -9,7 +9,7 @@ import matplotlib.dates as mdates
 
 # %%
 # 1. Đọc dữ liệu từ file CSV
-df = pd.read_csv('weather_data.csv')
+df = pd.read_csv('Weather_VietNam_2025.csv')
 
 # 2. Lọc các cột cần thiết
 df_clean = df[['DATE', 'NAME', 'TAVG']].copy()

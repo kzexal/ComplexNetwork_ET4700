@@ -7,6 +7,7 @@ Thư mục này chứa báo cáo, mã nguồn và dữ liệu cho bài tập/bá
 ```text
 GiuaKy/
 ├── BaoCaoGiuaKy_BuiDuyKhanh.docx   # Báo cáo giữa kỳ (bản Word)
+├── SlideGiuaKi.pdf                 # Slide báo cáo giữa kỳ (bản PDF)
 ├── Code.py                         # Mã nguồn Python chạy cục bộ (local)
 ├── Code.ipynb                      # Jupyter Notebook phân tích & trực quan hóa (chạy local hoặc Google Colab)
 ├── Weather_VietNam_2025.csv        # Dữ liệu thời tiết Việt Nam năm 2025
@@ -21,6 +22,11 @@ GiuaKy/
   - `LATITUDE`, `LONGITUDE`, `ELEVATION`: Vĩ độ, kinh độ và độ cao của trạm.
   - `DATE`: Ngày ghi nhận (`DD/MM/YYYY`).
   - `TAVG`, `TMAX`, `TMIN`: Nhiệt độ trung bình, cao nhất và thấp nhất.
+
+### Nguồn dữ liệu (Reference)
+
+- **Đơn vị cung cấp:** NOAA — National Centers for Environmental Information (NCEI), bộ dữ liệu **Global Historical Climatology Network - Daily (GHCN-Daily)** (định dạng mã trạm `VMM000xxxxx` và các trường `STATION`, `NAME`, `LATITUDE`, `LONGITUDE`, `ELEVATION`, `DATE`, `TAVG`, `TMAX`, `TMIN`).
+- **Trang thông tin:** [https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily]
 
 ## Cách chạy mã nguồn
 

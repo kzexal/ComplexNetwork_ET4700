@@ -11,6 +11,13 @@ Tái tạo và khảo sát thực nghiệm nghiên cứu **"Mapping images into 
 │   └── ordinal_networks_full.ipynb   # Phiên bản Jupyter Notebook (phù hợp chạy trên Google Colab)
 ├── dataset/                      # Thư mục dữ liệu (chứa hướng dẫn về Normalized Brodatz Texture Dataset)
 │   └── README.md
+├── GiuaKy/                       # Báo cáo, mã nguồn và dữ liệu giữa kỳ
+│   ├── BaoCaoGiuaKy_BuiDuyKhanh.docx
+│   ├── SlideGiuaKi.pdf
+│   ├── Code.py
+│   ├── Code.ipynb
+│   ├── Weather_VietNam_2025.csv
+│   └── README.md
 ├── SlideCuoiKy.pptx              # Slide báo cáo cuối kỳ (bản PowerPoint)
 ├── SlideCuoiKy.pdf               # Slide báo cáo cuối kỳ (bản PDF)
 ├── Readme.md                     # Tài liệu hướng dẫn dự án
