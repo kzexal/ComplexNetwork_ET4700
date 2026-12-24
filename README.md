@@ -18,9 +18,11 @@ Tái tạo và khảo sát thực nghiệm nghiên cứu **"Mapping images into 
 │   ├── Code.ipynb
 │   ├── Weather_VietNam_2025.csv
 │   └── README.md
-├── SlideCuoiKy.pptx              # Slide báo cáo cuối kỳ (bản PowerPoint)
-├── SlideCuoiKy.pdf               # Slide báo cáo cuối kỳ (bản PDF)
-├── Readme.md                     # Tài liệu hướng dẫn dự án
+├── slide/                        # Slide báo cáo cuối kỳ
+│   ├── SlideCuoiKy.pptx              # Bản PowerPoint
+│   └── SlideCuoiKy.pdf               # Bản PDF
+├── .gitignore                    # Danh sách file/thư mục bỏ qua khi commit Git
+├── README.md                     # Tài liệu hướng dẫn dự án
 └── outputs/                      # Thư mục đầu ra (tự tạo khi chạy code)
     ├── figures/                  # Toàn bộ ảnh/biểu đồ được in ra từ code
     ├── tables/                   # Bảng số liệu xuất ra (CSV)
